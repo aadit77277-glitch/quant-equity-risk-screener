@@ -1,0 +1,8 @@
+ticker,ann_return_pct,ann_volatility_pct,sharpe_ratio,sortino_ratio,max_drawdown_pct,daily_var_95_pct,beta_vs_spy,risk_tier
+PG,17.11,12.46,1.03,1.68,-5.51,-1.27,0.36,DEFENSIVE
+SPY,9.29,13.32,0.38,0.63,-9.25,-1.29,1.0,DEFENSIVE
+AAPL,11.5,21.16,0.34,0.55,-17.84,-2.19,1.26,MODERATE_RISK
+NVDA,7.83,43.18,0.08,0.14,-31.53,-4.32,2.36,HIGH_RISK
+XOM,-15.35,24.55,-0.8,-1.25,-21.86,-2.7,0.96,MODERATE_RISK
+TLT,-8.95,16.07,-0.82,-1.35,-23.96,-1.8,-0.42,DEFENSIVE
+JPM,-12.98,20.09,-0.86,-1.49,-26.67,-1.99,1.14,HIGH_RISK
